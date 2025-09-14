@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BYhub E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">BYhub<span>.in</span></div>
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button>🔍</button>
+    </div>
+    <div class="nav-links">
+      <span id="welcomeUser"></span>
+      <button id="darkModeToggle">🌙</button>
+      <a href="#" id="cartBtn">Cart 🛒</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to BYhub</h2>
+    <p>Shop your favorite products</p>
+  </section>
+
+  <section class="products" id="productGrid"></section>
+
+  <aside class="cart-sidebar" id="cartSidebar">
+    <h2>Your Cart</h2>
+    <ul id="cartList">
+      <li>Your cart is empty</li>
+    </ul>
+    <h3 id="cartTotal">Total: ₹0.00</h3>
+    <button id="checkoutBtn">Checkout</button>
+    <button id="closeCart">Close</button>
+  </aside>
+
+  <footer class="footer">
+    <div class="back-to-top">
+      <a href="#">Back to top</a>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h3>Get to Know Us</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press Releases</a></li>
+          <li><a href="#">BYhub Science</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Connect with Us</h3>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Make Money with Us</h3>
+        <ul>
+          <li><a href="#">Sell on BYhub</a></li>
+          <li><a href="#">Advertise Your Products</a></li>
+          <li><a href="#">BYhub Pay</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Let Us Help You</h3>
+        <ul>
+          <li><a href="#">COVID-19 and BYhub</a></li>
+          <li><a href="#">Your Account</a></li>
+          <li><a href="#">Returns Centre</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BYhub Store Clone</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
